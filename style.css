@@ -1,0 +1,269 @@
+body { 
+    margin: 0;
+    font-family: 'Raleway', sans-serif;
+    background-color: #ffffff;
+    color: rgb(194, 13, 83);
+}
+
+img {
+    width: 300px;
+	border-radius: 20px;
+    margin: 30px;
+}
+
+@font-face {
+    font-family:"Titre2";
+    src: url(Velnica.ttf);
+}
+
+h2 {
+    font-family:"Titre2";
+    text-align: center; 
+    font-size:70px;
+    color: black;
+}
+ 
+@font-face {
+    font-family:"h3" ;
+    src: url(Darling.ttf);
+}
+
+h3 {
+    font-family:"h3";
+    text-align: center;
+    font-size:60px;
+}
+
+@font-face {
+    font-family:"p1";
+    src: url(josephsophia.ttf);
+}
+
+p{
+    font-family:"p1" ;
+    text-align:center ;
+    font-size: 30px;
+    color: grey;
+}
+
+@font-face {
+    font-family:"t1" ;
+    src: url(Lonely\ Study.otf);
+}
+
+t{
+    font-family:"t1" ;
+    text-align:center ;
+    font-size: 25px;
+    color: rgb(63, 59, 59);
+}
+
+a { 
+    display: inline-flex;          
+    align-items: center;
+    justify-content: center;
+
+    width: 170px;                  
+    height: 40px;
+    margin: 8px;
+
+    border-radius: 30px;            
+    border: 3px solid #ff4d6d;     
+
+    color: #ff4d6d;                
+    text-decoration: none;         
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    text-align: center;
+
+    transition: 
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+                   
+a:hover {
+    transform: scale(1.2);               
+    box-shadow: 0 0 20px #ff4d6d;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.logo-lien {
+    width: 100px;
+    height: auto;
+    position: relative;
+    z-index: 999;
+}
+
+.b {
+    width: 150px;
+    height: 140px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 20px;
+    border: 3px solid #ff4d6d;
+
+    cursor: pointer;
+    position: relative;
+    z-index: 10;
+}
+b:hover {
+    transform: scale(1.2);               
+    box-shadow: 0 0 20px #ff4d6d;
+}
+
+.b img {
+    width: 70px;
+    pointer-events: none; 
+}
+
+.bloc {
+    display: flex;
+    align-items: center; 
+    gap: 20px;
+}
+
+.bloc2 {
+    display: flex;
+    flex-direction: row-reverse; 
+    align-items: center;
+}
+
+
+.bulle {
+    
+    position: absolute;
+    display: inline-flex;          
+    align-items: center;
+    justify-content: center;
+
+    width: 470px;                  
+    height: 40px;
+    margin: 8px;
+
+    border-radius: 30px;            
+    border: 3px solid #ff4d6d;  
+    
+     opacity: 0;
+    transform: translateY(10px);
+    transition: 0.8s ease;
+}
+
+.bulle.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.gauche {
+    left: 20px;
+}
+
+.droite {
+    right: 20px;
+}
+
+/* Position verticale */
+.haut {
+    top: 40px;
+}
+
+.milieu {
+    top: 180px;
+}
+
+.bas {
+    bottom: 60px;
+}
+
+.milieu {
+    top: 40%;
+    transform: translateY(-50%);
+}
+
+.cadre {
+    display: inline-flex;          
+    align-items: center;
+    justify-content: center;
+
+    width: 1000px;                  
+    height: 40px;
+    margin: 8px;
+
+    border-radius: 60px;            
+    border: 3px solid #ff4d6d; 
+}
+
+.centre {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.bouquet {
+    width: 200px;
+    margin-bottom: 10px; 
+}
+
+.titre {
+    margin: 0;
+    margin-bottom: 5px; 
+}
+
+.soustitre {
+    margin: 0;
+}
+
+.fade-in {
+    opacity: 0;
+    animation: apparition 1.5s ease forwards;
+    transition-duration: 1.2s;
+}
+
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.video {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.video iframe {
+    width: 560px;
+    height: 315px;
+    border-radius: 20px;   
+}
+
+.page {
+    max-width: 600px;      
+    margin: auto;          
+    padding: 40px 20px;    
+    text-align: center;    
+    line-height: 1.6;  
+}
+
+.fond {
+    background-image: url("papier\ ecraser.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 400px;
+}
+
+.espace h2 {
+    margin-bottom: 4px;
+}
+
+.espace p {
+    margin-top: 0;
+}

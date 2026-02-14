@@ -1,0 +1,46 @@
+<html lang="fr">
+	<head>
+		<meta charset="utf-8">
+		<title>Pour toi mon Amour</title>
+		<link rel="stylesheet" href="style.css">
+		<link rel="stylesheet" href="animations.css">
+	</head>
+    <script src="animations.js"></script>
+	<body>
+
+<div class="carte">
+
+    <div style="text-align: center;" class="fade-in centre">
+	<img src="bouquet.jpg" class="bouquet">
+    <h3 class="titre">Un Beau Bouquet</h3>
+    <p class="soustitre">De Belles Fleurs Pour Toi</p>
+    </div>
+
+    <!-- Bulles gauche -->
+    <div class="bulle gauche haut"><p> Tu es la plus belle personne que j'ai rencontré </p></div>
+    <div class="bulle gauche milieu"><p> Tu as le plus beau sourire du monde </p></div>
+    <div class="bulle gauche bas"><p>Je t'aimerais plus que tout, toute ma vie</p></div>
+
+    <!-- Bulles droite -->
+    <div class="bulle droite haut"><p>Tu as apporter beaucoup de bonheur dans ma vie</p></div>
+    <div class="bulle droite milieu"><p>Tu es mon refuge à tout jamais</p></div>
+    <div class="bulle droite bas"><p>Tu me rendra toujours heureuse</p></div>
+
+<script>
+window.onload = () => {
+    document.querySelectorAll(".bulle").forEach((b, i) => {
+        setTimeout(() => {
+            b.classList.add("visible");
+        }, i * 300);
+    });
+};
+</script>
+
+        </div>
+
+        <div style="text-align: center;" class="fade-in a">
+        <a class="a" href="p2.html">On retourne voir les autres ?</a>
+        </div>
+
+    </body>
+</html>
